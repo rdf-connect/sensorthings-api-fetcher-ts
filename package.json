@@ -40,7 +40,7 @@
     "vitest": "^3.2.7"
   },
   "dependencies": {
-    "mqtt": "^5.18.0",
+    "mqtt": "^5.18.1",
     "winston": "^3.19.0"
   }
 }
